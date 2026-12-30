@@ -20,4 +20,5 @@ The first person in is the host and presses Start (2 to 4 players).
 ## Test without Discord
 `npm install && npm start`, then open http://localhost:3000 in two tabs.
 
+The game code is in `public/game.js` (Discord blocks inline scripts).
 `public/sdk.js` is built from client.js with: npx esbuild client.js --bundle --minify --outfile=public/sdk.js
